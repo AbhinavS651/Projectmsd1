@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>TechNova</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+      padding: 20px 10%;
+      color: white;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00bcd4;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      background: white;
+      color: #0072ff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .cta-button:hover {
+      background: #e0e0e0;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 10%;
+      background: #f7f7f7;
+      flex-wrap: wrap;
+    }
+
+    .feature {
+      flex: 1;
+      text-align: center;
+      padding: 20px;
+      max-width: 300px;
+    }
+
+    .feature h3 {
+      font-size: 1.5rem;
+      color: #0072ff;
+      margin: 15px 0;
+    }
+
+    .feature p {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    .feature img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .feature {
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">TechNova</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>Welcome to TechNova</h1>
+      <p>Innovative tech solutions designed to power your future.</p>
+      <a href="#" class="cta-button">Get Started</a>
+    </section>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/3143/3143460.png" alt="Fast">
+      <h3>Fast</h3>
+      <p>Experience blazing fast performance with our tech.</p>
+    </div>
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/2889/2889676.png" alt="Secure">
+      <h3>Secure</h3>
+      <p>We take your privacy and data security seriously.</p>
+    </div>
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/751/751381.png" alt="Reliable">
+      <h3>Reliable</h3>
+      <p>Our system is always up. Like always. 99.99% uptime.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TechNova. All rights reserved.</p>
+  </footer>
+</body>
+</html>
